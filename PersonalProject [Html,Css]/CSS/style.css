@@ -1,0 +1,17 @@
+body {
+  background-color: #101010;
+  color: #FFFFFF;
+  font-family: 'Manrope', sans-serif;
+}
+
+main {
+  background: #101010;
+}
+
+section {
+  background: #141414;
+}
+
+.container {
+  background: transparent;
+}
