@@ -149,10 +149,8 @@ button, a {
             rgba(0,0,0,0.55),
             rgba(0,0,0,0.2)
         ),
-        url('../images/hero.jpg');
+        radial-gradient(circle at 75% 40%, #1d1a14, #0a0a0a 70%);
 
-    background-size: cover;
-    background-position: center;
     background-color: #151515;
 }
 
@@ -468,10 +466,8 @@ button, a {
             rgba(0,0,0,0.92),
             rgba(0,0,0,0.4)
         ),
-        url('../images/rent.jpg');
+        radial-gradient(circle at 80% 50%, #1d1a14, #0a0a0a 70%);
 
-    background-size: cover;
-    background-position: center;
     background-color: #171717;
 }
 
@@ -887,4 +883,148 @@ footer p {
         padding: 18px;
     }
 
+}
+
+/* =========================================
+   18. EXTRA FEATURES (added)
+========================================= */
+
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.skip-link { position: absolute; left: -999px; top: 0; background: var(--gold); color: #000; padding: 10px 16px; z-index: 2000; font-weight: 700; }
+.skip-link:focus { left: 0; }
+
+/* hero + rent photo frames */
+.hero { justify-content: space-between; gap: 40px; }
+.rent-banner { justify-content: space-between; gap: 40px; }
+.hero-figure, .rent-figure {
+    position: relative; z-index: 2; flex: 0 1 340px; margin: 0;
+    border: 1px solid rgba(200,169,107,0.45);
+    padding: 10px; background: rgba(8,8,8,0.6);
+    animation: floatY 6s ease-in-out infinite;
+}
+.hero-figure img, .rent-figure img { width: 100%; height: auto; max-height: 520px; object-fit: cover; }
+.hero-figure figcaption, .rent-figure figcaption {
+    font-size: 10px; letter-spacing: 3px; color: var(--gold); padding-top: 10px; text-align: center;
+}
+.hero-figure::before, .rent-figure::before {
+    content: ''; position: absolute; inset: -1px; border: 1px solid var(--gold);
+    clip-path: polygon(0 0, 30px 0, 0 30px); pointer-events: none;
+}
+
+/* gold shimmer line under headings */
+.section-heading h2::after, .intro-content h2::after {
+    content: ''; display: block; width: 70px; height: 2px; margin: 18px auto 0;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    background-size: 200% 100%; animation: shimmer 3s linear infinite;
+}
+.intro-content h2::after { margin-left: 0; }
+
+/* car cards */
+.car-card[hidden] { display: none; }
+.car-card .tag {
+    position: absolute; top: 14px; left: 14px; background: var(--gold); color: #000;
+    font-size: 10px; font-weight: 800; letter-spacing: 1.5px; padding: 5px 10px;
+}
+.car-image { position: relative; }
+
+/* filter bar (CSS only: hidden radio buttons + labels) */
+.filter-radio { position: absolute; opacity: 0; pointer-events: none; }
+.filter-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 50px; }
+.filter-bar label {
+    color: #ccc; border: 1px solid #333; padding: 11px 22px; cursor: pointer;
+    font: 700 11px 'Montserrat', sans-serif; letter-spacing: 1.5px; transition: var(--transition);
+}
+.filter-bar label:hover { border-color: var(--gold); color: var(--gold); }
+.result-count { text-align: center; color: var(--gray); font-size: 12px; margin: -30px 0 40px; }
+
+#f-all:checked ~ .filter-bar label[for="f-all"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-all:focus-visible ~ .filter-bar label[for="f-all"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-audi:checked ~ .filter-bar label[for="f-audi"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-audi:focus-visible ~ .filter-bar label[for="f-audi"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-bmw:checked ~ .filter-bar label[for="f-bmw"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-bmw:focus-visible ~ .filter-bar label[for="f-bmw"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-bugatti:checked ~ .filter-bar label[for="f-bugatti"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-bugatti:focus-visible ~ .filter-bar label[for="f-bugatti"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-lamborghini:checked ~ .filter-bar label[for="f-lamborghini"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-lamborghini:focus-visible ~ .filter-bar label[for="f-lamborghini"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-mercedes:checked ~ .filter-bar label[for="f-mercedes"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-mercedes:focus-visible ~ .filter-bar label[for="f-mercedes"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-porsche:checked ~ .filter-bar label[for="f-porsche"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-porsche:focus-visible ~ .filter-bar label[for="f-porsche"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-range-rover:checked ~ .filter-bar label[for="f-range-rover"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-range-rover:focus-visible ~ .filter-bar label[for="f-range-rover"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-volkswagen:checked ~ .filter-bar label[for="f-volkswagen"] { background: var(--gold); border-color: var(--gold); color: #000; }
+#f-volkswagen:focus-visible ~ .filter-bar label[for="f-volkswagen"] { outline: 2px solid var(--gold); outline-offset: 3px; }
+#f-audi:checked ~ .cars-container .car-card:not([data-brand="Audi"]) { display: none; }
+#f-bmw:checked ~ .cars-container .car-card:not([data-brand="BMW"]) { display: none; }
+#f-bugatti:checked ~ .cars-container .car-card:not([data-brand="Bugatti"]) { display: none; }
+#f-lamborghini:checked ~ .cars-container .car-card:not([data-brand="Lamborghini"]) { display: none; }
+#f-mercedes:checked ~ .cars-container .car-card:not([data-brand="Mercedes"]) { display: none; }
+#f-porsche:checked ~ .cars-container .car-card:not([data-brand="Porsche"]) { display: none; }
+#f-range-rover:checked ~ .cars-container .car-card:not([data-brand="Range Rover"]) { display: none; }
+#f-volkswagen:checked ~ .cars-container .car-card:not([data-brand="Volkswagen"]) { display: none; }
+
+/* services cards fade in on load */
+.service-card { animation: fadeUp 0.9s ease both; }
+
+/* video */
+.video-section { padding: 110px 8%; background: #0d0d0d; }
+.video-wrap {
+    max-width: 960px; margin: 0 auto; border: 1px solid rgba(200,169,107,0.35); padding: 10px; background: #050505;
+}
+.video-wrap video { width: 100%; height: auto; display: block; background: #000; }
+.video-wrap figcaption { color: var(--gray); font-size: 12px; padding: 14px 6px 4px; }
+
+/* brands (external links) */
+.brands-section { padding: 70px 8%; text-align: center; border-top: 1px solid #1f1f1f; }
+.brands-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 30px; }
+.brands-list a {
+    padding: 12px 22px; border: 1px solid #2c2c2c; font-size: 11px; font-weight: 700; letter-spacing: 2px; color: #ccc; transition: var(--transition);
+}
+.brands-list a:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-4px); }
+
+/* forms */
+.form-section { padding: 100px 8%; background: var(--black); }
+.form-box {
+    max-width: 760px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px;
+    background: var(--dark-card); border: 1px solid #292929; padding: 40px;
+}
+.field { flex: 1 1 280px; display: flex; flex-direction: column; gap: 8px; }
+.field.full { flex-basis: 100%; }
+.field label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; color: var(--gold); }
+.field input, .field select, .field textarea {
+    background: #0d0d0d; border: 1px solid #333; color: #fff; padding: 14px; font: 14px 'Montserrat', sans-serif; transition: var(--transition);
+}
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--gold); outline: none; box-shadow: 0 0 0 3px rgba(200,169,107,0.15); }
+.form-box button { cursor: pointer; border: 1px solid var(--gold); font-family: 'Montserrat', sans-serif; }
+
+/* table wrapper + links */
+.table-scroll { overflow-x: auto; }
+.services-section caption { text-align: left; color: var(--gray); font-size: 12px; padding-bottom: 8px; }
+.services-section th { text-align: left; }
+.map-link { display: inline-block; margin-top: 18px; color: var(--gold); font-size: 11px; font-weight: 700; letter-spacing: 1px; border-bottom: 1px solid var(--gold); }
+.service-card a { color: var(--gold); }
+
+/* footer */
+.footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; padding-bottom: 30px; margin-bottom: 25px; border-bottom: 1px solid #1d1d1d; }
+.footer-top ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.footer-top a { font-size: 11px; letter-spacing: 1.5px; color: #aaa; transition: var(--transition); }
+.footer-top a:hover { color: var(--gold); }
+
+@keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+@media (max-width: 992px) {
+    .hero, .rent-banner { flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 60px; padding-bottom: 60px; }
+    .hero { height: auto; }
+    .hero-figure, .rent-figure { flex-basis: auto; width: 260px; }
+    .video-section, .form-section { padding: 80px 5%; }
+}
+@media (max-width: 650px) {
+    .hero-figure, .rent-figure { display: none; }
+    .form-box { padding: 25px 18px; }
+    .filter-bar label { padding: 10px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
 }
