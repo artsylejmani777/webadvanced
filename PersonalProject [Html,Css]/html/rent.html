@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<<<<<<< HEAD
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,24 +9,26 @@
     <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body id="top">
-<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="navbar">
-    <a href="index.html" class="logo" aria-label="ART AUTO SALON home">
+    <a href="index.html" class="logo">
         <img src="images/art.png" alt="ART AUTO SALON">
     </a>
-    <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html">HOME</a><a href="cars.html">CARS</a><a href="rent.html" class="active" aria-current="page">RENT</a><a href="contact.html">CONTACT</a>
+    <nav class="nav-links">
+        <a href="index.html">HOME</a>
+        <a href="cars.html">CARS</a>
+        <a href="rent.html" class="active">RENT</a>
+        <a href="contact.html">CONTACT</a>
     </nav>
     <a href="contact.html" class="nav-button">CONTACT US ↗</a>
 </header>
 
 <main id="main">
-    <section class="rent-banner" aria-labelledby="rent-h">
+    <section class="rent-banner">
         <div class="rent-overlay"></div>
         <div class="rent-content">
             <span>PREMIUM CAR RENTAL</span>
-            <h2 id="rent-h">DRIVE YOUR <span>EXPERIENCE.</span></h2>
+            <h2>DRIVE YOUR <span>EXPERIENCE.</span></h2>
             <p>Choose your vehicle and enjoy the journey.</p>
             <a href="#book" class="btn-primary">BOOK YOUR CAR ↗</a>
         </div>
@@ -37,10 +38,10 @@
         </figure>
     </section>
 
-    <section class="services-section" aria-labelledby="opt-title">
+    <section class="services-section">
         <header class="section-heading">
             <span class="section-tag">OUR SERVICES</span>
-            <h2 id="opt-title">RENTAL <span>OPTIONS.</span></h2>
+            <h2>RENTAL <span>OPTIONS.</span></h2>
         </header>
         <div class="services-container">
             <article class="service-card"><span>01</span><h3>DAILY RENTAL</h3><p>Flexible rental for short journeys and everyday use.</p></article>
@@ -50,7 +51,9 @@
         <div class="table-scroll">
             <table>
                 <caption>Rental plans compared. Prices depend on the car, so ask us for an offer.</caption>
-                <thead><tr><th scope="col">PLAN</th><th scope="col">DURATION</th><th scope="col">BEST FOR</th><th scope="col">PRICE</th></tr></thead>
+                <thead>
+                    <tr><th>PLAN</th><th>DURATION</th><th>BEST FOR</th><th>PRICE</th></tr>
+                </thead>
                 <tbody>
                     <tr><td>Daily</td><td>1 to 6 days</td><td>City trips, events</td><td>On request</td></tr>
                     <tr><td>Weekly</td><td>7 days or more</td><td>Holidays, business trips</td><td>On request</td></tr>
@@ -60,15 +63,15 @@
         </div>
     </section>
 
-    <section class="form-section" id="book" aria-labelledby="book-title">
+    <section class="form-section" id="book">
         <header class="section-heading">
             <span class="section-tag">BOOKING REQUEST</span>
-            <h2 id="book-title">BOOK YOUR <span>CAR.</span></h2>
+            <h2>BOOK YOUR <span>CAR.</span></h2>
             <p>Send us your dates and we will reply with an offer.</p>
         </header>
         <form class="form-box" action="mailto:info@artautosalon.com?subject=Rental%20request" method="post" enctype="text/plain">
-            <div class="field"><label for="r-name">FULL NAME</label><input id="r-name" name="name" required autocomplete="name"></div>
-            <div class="field"><label for="r-email">EMAIL</label><input id="r-email" name="email" type="email" required autocomplete="email"></div>
+            <div class="field"><label for="r-name">FULL NAME</label><input id="r-name" name="name" required></div>
+            <div class="field"><label for="r-email">EMAIL</label><input id="r-email" name="email" type="email" required></div>
             <div class="field full"><label for="r-car">CAR</label>
                 <select id="r-car" name="car">
                     <option value="Range Rover Sport 2023">Range Rover Sport 2023</option>
@@ -90,78 +93,16 @@
             <div class="field"><label for="r-to">TO</label><input id="r-to" name="to" type="date" required></div>
             <button type="submit" class="btn-primary">SEND REQUEST ↗</button>
         </form>
-=======
-<html>
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rent a Car | ART AUTO SALON</title>
-    <link rel="stylesheet" href="CSS/style.css">
-</head>
-<body>
-
-<header class="navbar">
-    <a href="index.html" class="logo">
-        <img src="images/art.png" alt="ART AUTO SALON">
-    </a>
-    <nav class="nav-links">
-        <a href="index.html">HOME</a>
-        <a href="cars.html">CARS</a>
-        <a href="rent.html" class="active">RENT</a>
-        <a href="contact.html">CONTACT</a>
-    </nav>
-</header>
-
-<main>
-    <section class="rent-banner">
-        <div class="rent-overlay"></div>
-        <div class="rent-content">
-            <span>PREMIUM CAR RENTAL</span>
-            <h2>DRIVE YOUR <span>EXPERIENCE.</span></h2>
-            <p>Choose your vehicle and enjoy the journey.</p>
-            <a href="contact.html" class="btn-primary">BOOK YOUR CAR ↗</a>
-        </div>
-    </section>
-
-    <section class="services-section">
-        <div class="section-heading">
-            <div>
-                <span class="section-tag">OUR SERVICES</span>
-                <h2>RENTAL <span>OPTIONS.</span></h2>
-            </div>
-        </div>
-
-        <div class="services-container">
-            <article class="service-card">
-                <span>01</span>
-                <h3>DAILY RENTAL</h3>
-                <p>Flexible rental for short journeys and everyday use.</p>
-            </article>
-
-            <article class="service-card">
-                <span>02</span>
-                <h3>WEEKLY RENTAL</h3>
-                <p>Enjoy more time on the road with weekly rental options.</p>
-            </article>
-
-            <article class="service-card">
-                <span>03</span>
-                <h3>PREMIUM RENTAL</h3>
-                <p>Experience luxury and performance with premium vehicles.</p>
-            </article>
-        </div>
->>>>>>> 9ae76bbf0ca1b0f96b2da19aa5b3b3be1cb27281
     </section>
 </main>
 
 <footer class="footer">
-<<<<<<< HEAD
     <div class="footer-top">
         <div>
             <h3>ART AUTO SALON</h3>
             <p>PREMIUM CARS. PREMIUM SERVICE.</p>
         </div>
-        <nav aria-label="Footer navigation">
+        <nav>
             <ul>
                 <li><a href="cars.html">CARS</a></li>
                 <li><a href="rent.html">RENT</a></li>
@@ -177,13 +118,3 @@
 </footer>
 </body>
 </html>
-=======
-    <div class="footer-bottom">
-        <p>© 2026 ART AUTO SALON. ALL RIGHTS RESERVED.</p>
-        <a href="index.html">BACK HOME ↑</a>
-    </div>
-</footer>
-
-</body>
-</html>
->>>>>>> 9ae76bbf0ca1b0f96b2da19aa5b3b3be1cb27281
